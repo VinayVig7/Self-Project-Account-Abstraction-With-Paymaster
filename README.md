@@ -1,12 +1,6 @@
 # ERC-4337 — Account Abstraction (Project 10)
 
 
-A compact, developer-focused README for the ERC-4337 Account Abstraction project with Paymaster support. Copy the Markdown below from the printed output and place it in your repository `README.md`.
-
-
-Usage: run `python README.py` to print the Markdown to stdout so you can copy it easily.
-
-
 ## 🚀 Project Summary
 A learning project demonstrating a minimal smart-account (ERC4337) implementation and a simple whitelist Paymaster (v0.6 style). The repo contains deployment scripts, signing & submission scripts (with and without a Paymaster), and a full Forge/Foundry test suite that validates validation + execution (`handleOps`).
 
